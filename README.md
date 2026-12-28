@@ -6,4 +6,4 @@ UNC BME Fab Lab’s Trotec Speedy 400 (80 W CO₂) with Ruby 2.11
 
 <img src="photos/rotary-drive.jpg" alt="Rotary drive with the belt guard removed for identification" width="32%"> <img src="photos/leveling.jpg" alt="Leveling a tapered glass on the rollers" width="32%"> <img src="photos/engraved-glasses.jpg" alt="Two finished pint glasses with engraved designs" width="32%">
 
-Keep the belt guard on during use.
+
